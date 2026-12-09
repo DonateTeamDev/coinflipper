@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Новый модуль: coinflip
 
 ## Это мой модуль, который я почти не навайбкодил.
@@ -58,3 +59,6 @@ coinflip.file
 # или
 coinflip.file.coin
 ```
+=======
+# coinflip
+>>>>>>> 4bbca76ac336c4ecdeda2154ea8503e295f5c642683712bfd3b4039d8e0a1cfc
