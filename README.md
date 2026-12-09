@@ -1,5 +1,8 @@
 # New module: coinflipper
 
+[![github: repository](https://www.freewebtools.com/api/badge/label-value-fe7d37.svg?label=github&value=repository&style=flat&labelColor=555)](https://github.com/DonateTeamDev/coinflipper)
+[![python: 3.10+](https://www.freewebtools.com/api/badge/label-value-007ec6.svg?label=python&value=3.10%2B&style=flat&labelColor=555)](https://pypi.org/project/coinflipper/)
+
 ## This is my module, which I almost didn't vibe-code.
 
 ## 1. What it can do
