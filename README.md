@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Новый модуль: coinflip
+# Новый модуль: coinflipper
 
 ## Это мой модуль, который я почти не навайбкодил.
 
@@ -13,18 +12,18 @@
 
 ## Напишите в cmd/bash вот это:
 ```bash
-pip install coinflip
+pip install coinflipper
 ```
 
 ## 3. Использование
 
 ## Сначала делаем импорт:
 ```python
-import coinflip
+import coinflipper
 ```
 ### Чтобы подбросить монетку, надо сделать:
 ```python
-coin_name=coinflip.new_coin("Название") # создание нашей монетки
+coin_name=coinflipper.new_coin("Название") # создание нашей монетки
 coin_name.flip() # подбросить
 ```
 ## Чтобы показать статистику монетки, надо сделать:
@@ -55,10 +54,7 @@ b=coin_name.tails # решка
 ```
 ## Служебные функции (не советуется трогать):
 ```python
-coinflip.file
+coinflipper.file
 # или
-coinflip.file.coin
+coinflipper.file.coin
 ```
-=======
-# coinflip
->>>>>>> 4bbca76ac336c4ecdeda2154ea8503e295f5c642683712bfd3b4039d8e0a1cfc
