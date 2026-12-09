@@ -1,60 +1,75 @@
-# Новый модуль: coinflipper
+# New module: coinflipper
 
-## Это мой модуль, который я почти не навайбкодил.
+## This is my module, which I almost didn't vibe-code.
 
-## 1. Что он умеет делать
+## 1. What it can do
 
-### 1.1 Он умеет подбрасывать монетку
-### 1.2 Можно посмотреть, сколько орлов или решек выпало всего
-### 1.3 Есть функция создания новой монетки
+### 1.1 It can flip a coin
+### 1.2 You can check how many heads or tails have been flipped in total
+### 1.3 There is a function to create a new coin
 
-## 2. Установка
+## 2. Installation
 
-## Напишите в cmd/bash вот это:
+## Type this in cmd/bash:
 ```bash
 pip install coinflipper
 ```
+## 3. Usage
 
-## 3. Использование
-
-## Сначала делаем импорт:
+## First, import it:
 ```python
 import coinflipper
 ```
-### Чтобы подбросить монетку, надо сделать:
+## Important!
+## If you here, the own language is Russian, to change language, do this:
 ```python
-coin_name=coinflipper.new_coin("Название") # создание нашей монетки
-coin_name.flip() # подбросить
+coinflipper.lang("eng/ru")
 ```
-## Чтобы показать статистику монетки, надо сделать:
+
+## To flip a coin, do this:
+```python
+coin_name = coinflipper.new_coin("Name") # creating our coin
+coin_name.flip() # flip it
+```
+## To show the coin's statistics, do this:
 ```python
 print(coin_name.stats())
 ```
-## Примерный вывод:
+## Example output:
 ```
-'Орлов: 1, решек: 0'
+'Heads: 1, tails: 0'
 ```
-
-## Чтобы показать имя монетки, надо сделать:
+## To show the coin's name, do this:
 ```python
 print(coin_name.name)
 ```
-## Чтобы найти сколько раз выпал орёл, надо сделать:
+## To find out how many times it landed on heads, do this:
 ```python
 print(coin_name.heads)
 ```
-## Чтобы найти сколько раз выпала решка, надо сделать:
+## To find out how many times it landed on tails, do this:
 ```python
 print(coin_name.tails)
 ```
-## Если сохранить в переменную, то делайте:
+## If you want to save them to variables, do this:
 ```python
-a=coin_name.heads # орёл
-b=coin_name.tails # решка
+a = coin_name.heads # heads
+b = coin_name.tails # tails
 ```
-## Служебные функции (не советуется трогать):
+## To change the language, do this:
+```python
+coinflipper.lang("ru/eng")
+# if you enter a wrong one:
+coinflipper.lang("klingai")
+klingai (maybe fake) isn't implemented in coinflipper.
+```
+## To check current version, do this:
+```python
+coinflipper.version()
+```
+## Service functions (not recommended to touch):
 ```python
 coinflipper.file
-# или
+# or
 coinflipper.file.coin
 ```

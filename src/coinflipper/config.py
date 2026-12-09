@@ -1,0 +1,2 @@
+CURRENT_LANG="ru"
+AVAILABLE_LANGS=["ru", "eng"]
